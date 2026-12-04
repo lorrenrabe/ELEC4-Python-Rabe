@@ -63,8 +63,37 @@ python set1/p4/p4_exceptions.py
 
 ![P4 Invalid Menu Choice](set1/p4/screenshots/p4_invalid_menu.png)
 
-## Student Information
+## How to Run Set 2
 
-**Name:** Lorren D. Rabe  
-**Section:** IV-BSIT A  
-**Course:** ELEC 4 - Python Programming
+Run these commands from the repository root:
+
+```bash
+python set2/p5/p5_file_system.py
+python set2/p6/p6_recursion.py
+python set2/p7/p7_classes.py
+python set2/p8/p8_inheritance.py
+```
+
+## Set 2 Screenshots
+
+### P5 - Student Information File System
+
+![P5 Student Records](set2/p5/screenshots/p5_records.png)
+
+![P5 Search Student](set2/p5/screenshots/p5_search.png)
+
+![P5 Update Student](set2/p5/screenshots/p5_update.png)
+
+![P5 Updated Records](set2/p5/screenshots/p5_updated_records.png)
+
+### P6 - Recursion Toolkit
+
+![P6 Recursion Test](set2/p6/screenshots/p6_recursion_test.png)
+
+### P7 - Student Management System with Classes
+
+![P7 Classes Test](set2/p7/screenshots/p7_classes_test.png)
+
+### P8 - Inheritance and Polymorphism
+
+![P8 Inheritance Test](set2/p8/screenshots/p8_inheritance_test.png)
